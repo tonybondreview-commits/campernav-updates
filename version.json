@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.11.1",
+  "versionCode": 14,
+  "versionName": "1.12.0",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
-  "size": 45735100,
-  "notes": "Account e walkie-talkie collegati. Android Auto: zoom, impostazioni e tasto Parla. Profilo con foto."
+  "size": 45735104,
+  "notes": "Iscrizione e profilo rifatti a pagina intera (la tastiera non copre più i campi). Android Auto corretto."
 }
