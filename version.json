@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "1.14.0",
+  "versionCode": 17,
+  "versionName": "1.15.0",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
-  "size": 45768132,
-  "notes": "Nuova grafica: scegli Stile iPhone o Stile Pixel in Impostazioni → Mappa → Interfaccia. Camper 3D solo da vicino e in guida."
+  "size": 45784572,
+  "notes": "Traffico sul percorso, corsie agli svincoli, pedaggi e rotatorie, più tappe, percorsi da salvare e condividere. In guida la barra lunga per parlare."
 }
