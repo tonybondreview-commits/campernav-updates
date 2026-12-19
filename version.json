@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.13.0",
+  "versionCode": 16,
+  "versionName": "1.14.0",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
-  "size": 45751748,
-  "notes": "Walkie-talkie rinnovato: tieni premuto o premi e ripremi, bip di inizio e fine, inviti che aprono l'app, membri del gruppo e posizione degli amici. I messaggi si sentono anche in Android Auto."
+  "size": 45768132,
+  "notes": "Nuova grafica: scegli Stile iPhone o Stile Pixel in Impostazioni → Mappa → Interfaccia. Camper 3D solo da vicino e in guida."
 }
