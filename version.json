@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.16.0",
+  "versionCode": 19,
+  "versionName": "1.17.0",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
-  "size": 45784568,
-  "notes": "Guida adattata agli schermi larghi e bassi (autoradio): indicazioni compatte a sinistra. Partenza più vicina in 3D (zoom regolabile). Impostazioni raggruppate stile iPhone. Microfono dentro la barra in alto quando non navighi. Walkie-talkie: ascolto più rapido e niente raffica di messaggi vecchi."
+  "size": 45850108,
+  "notes": "Affidabilità: cartelli di altezza, larghezza e peso sulla mappa con misure dei camperisti (conferma, correggi, foto); i percorsi evitano misure verificate, limiti OpenStreetMap e vicoli troppo stretti stimati dalle case. Aree sosta con servizi confermati (acqua, scarichi, corrente…), prezzo, voto e foto. Segnalazioni lavori che scadono e smentite. Per contribuire serve l'account."
 }
