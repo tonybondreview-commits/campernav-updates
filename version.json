@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9.0",
-  "apk": "https://github.com/tonybondreview-commits/campernav-updates/releases/download/v1.9.0/CamperNav-1.9.0.apk",
-  "size": 45718712,
-  "notes": "Android Auto completo: cerca, soste vicine, indicazioni e ora di arrivo. Account per il walkie-talkie."
+  "versionCode": 13,
+  "versionName": "1.11.1",
+  "apk": "https://github.com/tonybondreview-commits/campernav-updates/releases/download/v1.11.1/CamperNav-1.11.1.apk",
+  "size": 45735100,
+  "notes": "Account e walkie-talkie collegati. Android Auto: zoom, impostazioni e tasto Parla. Profilo con foto."
 }
