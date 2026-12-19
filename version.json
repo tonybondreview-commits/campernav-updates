@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.18.0",
+  "versionCode": 21,
+  "versionName": "1.18.1",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
   "size": 45882872,
-  "notes": "Ora si chiama Navicamper. Meta in centro storico: parcheggio fuori con il tratto a piedi. Curve strette tra le case controllate sulla lunghezza del camper. Archivio delle correzioni sul telefono (vale anche offline). Tutor in autostrada, autonomia del gasolio, configurazione guidata alla prima apertura."
+  "notes": "Walkie-talkie: i messaggi vocali tornano ad arrivare subito (non aspettano più le ricerche su mappe e aree sosta) e non vengono scartati se l'orologio del telefono è un po' sbagliato."
 }
