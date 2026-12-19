@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "1.15.0",
+  "versionCode": 18,
+  "versionName": "1.16.0",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
-  "size": 45784572,
-  "notes": "Traffico sul percorso, corsie agli svincoli, pedaggi e rotatorie, più tappe, percorsi da salvare e condividere. In guida la barra lunga per parlare."
+  "size": 45784568,
+  "notes": "Guida adattata agli schermi larghi e bassi (autoradio): indicazioni compatte a sinistra. Partenza più vicina in 3D (zoom regolabile). Impostazioni raggruppate stile iPhone. Microfono dentro la barra in alto quando non navighi. Walkie-talkie: ascolto più rapido e niente raffica di messaggi vecchi."
 }
