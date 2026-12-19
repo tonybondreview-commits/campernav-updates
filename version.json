@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.17.0",
+  "versionCode": 20,
+  "versionName": "1.18.0",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
-  "size": 45850108,
-  "notes": "Affidabilità: cartelli di altezza, larghezza e peso sulla mappa con misure dei camperisti (conferma, correggi, foto); i percorsi evitano misure verificate, limiti OpenStreetMap e vicoli troppo stretti stimati dalle case. Aree sosta con servizi confermati (acqua, scarichi, corrente…), prezzo, voto e foto. Segnalazioni lavori che scadono e smentite. Per contribuire serve l'account."
+  "size": 45882872,
+  "notes": "Ora si chiama Navicamper. Meta in centro storico: parcheggio fuori con il tratto a piedi. Curve strette tra le case controllate sulla lunghezza del camper. Archivio delle correzioni sul telefono (vale anche offline). Tutor in autostrada, autonomia del gasolio, configurazione guidata alla prima apertura."
 }
