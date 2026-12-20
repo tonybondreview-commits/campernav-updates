@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.20.0",
+  "versionCode": 24,
+  "versionName": "1.21.0",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
-  "size": 45899260,
-  "notes": "Nuova scheda delle aree sosta: verifica sagoma del tuo camper, quota e meteo, voto, servizi confermati dai camperisti (acqua, grigie, nere, 230V, bagni, docce, Wi-Fi, animali), prezzo, stato e «Parcheggia qui»."
+  "size": 45899256,
+  "notes": "Nuova barra in basso durante la guida: arrivo, tempo e km in grande, barra di avanzamento del viaggio con code, tappe e Tutor, avvisi in arrivo (code, gasolio, Tutor, tappe) e pulsanti Dove dormo, Segnala, Fine."
 }
