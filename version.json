@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "1.18.1",
+  "versionCode": 22,
+  "versionName": "1.19.0",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
   "size": 45882872,
-  "notes": "Walkie-talkie: i messaggi vocali tornano ad arrivare subito (non aspettano più le ricerche su mappe e aree sosta) e non vengono scartati se l'orologio del telefono è un po' sbagliato."
+  "notes": "Controlli più affidabili: OpenStreetMap non viene più sovraccaricato (limiti, aree sosta e cartelli tornano a caricarsi, con nuovi tentativi automatici). Cartelli solo sulle strade per veicoli, non sulle ciclabili. Profilo altimetrico con riserva Mapbox. Rotatorie contate bene. Nuova ricerca «Vicino a te»: aree sosta, carico acqua, scarico, campeggi, GPL, parcheggi camper, lavaggi."
 }
