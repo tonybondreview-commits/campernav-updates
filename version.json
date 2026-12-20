@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "1.19.0",
+  "versionCode": 23,
+  "versionName": "1.20.0",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
-  "size": 45882872,
-  "notes": "Controlli più affidabili: OpenStreetMap non viene più sovraccaricato (limiti, aree sosta e cartelli tornano a caricarsi, con nuovi tentativi automatici). Cartelli solo sulle strade per veicoli, non sulle ciclabili. Profilo altimetrico con riserva Mapbox. Rotatorie contate bene. Nuova ricerca «Vicino a te»: aree sosta, carico acqua, scarico, campeggi, GPL, parcheggi camper, lavaggi."
+  "size": 45899260,
+  "notes": "Nuova scheda delle aree sosta: verifica sagoma del tuo camper, quota e meteo, voto, servizi confermati dai camperisti (acqua, grigie, nere, 230V, bagni, docce, Wi-Fi, animali), prezzo, stato e «Parcheggia qui»."
 }
