@@ -1,0 +1,47 @@
+# Aggiorna ogni settimana l'archivio di soste e limiti che l'app tiene sul telefono (ramo "data")
+name: Dati Navicamper
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['dati/**', '.github/workflows/dati.yml']
+  schedule:
+    - cron: '17 3 * * 1'
+permissions:
+  contents: write
+concurrency:
+  group: dati
+  cancel-in-progress: false
+jobs:
+  dati:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -yq osmium-tool
+          pip install osmium
+      - run: |
+          set -e
+          mkdir -p out
+          fa() {  # estratto Geofabrik, codice, nome
+            curl -fsSL --retry 3 -o a.osm.pbf "https://download.geofabrik.de/$1-latest.osm.pbf"
+            curl -fsSL --retry 3 -o a.poly "https://download.geofabrik.de/$1.poly"
+            osmium tags-filter --overwrite -o f.osm.pbf a.osm.pbf \
+              nwr/tourism=caravan_site,camp_site nwr/amenity=sanitary_dump_station,water_point nwr/motorhome \
+              nwr/fuel:lpg=yes nw/amenity=car_wash n/highway=speed_camera r/enforcement=average_speed \
+              nw/maxheight,maxheight:physical,maxwidth,maxwidth:physical,maxweight,maxlength \
+              w/access:conditional,motor_vehicle:conditional,vehicle:conditional,motorcar:conditional w/seasonal w/winter_service=no
+            python3 dati/crea_dati.py f.osm.pbf a.poly "$2" "$3" out
+            rm -f a.osm.pbf f.osm.pbf
+          }
+          fa europe/italy it Italia
+          fa europe/austria at Austria
+          fa europe/switzerland ch Svizzera
+          fa europe/slovenia si Slovenia
+      - run: |
+          cd out && git init -q -b data
+          git config user.name Navicamper && git config user.email campernav@users.noreply.github.com
+          echo "Dati © OpenStreetMap contributors, licenza ODbL (openstreetmap.org/copyright). Estratti Geofabrik." > LEGGIMI.txt
+          git add -A && git commit -qm "Dati $(date +%F)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data
