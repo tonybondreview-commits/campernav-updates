@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "1.27.0",
+  "versionCode": 31,
+  "versionName": "1.28.0",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
-  "size": 46014088,
-  "notes": "• Segnala un contenuto sbagliato o offensivo e nascondi un utente\n• Termini d'uso all'iscrizione, pagina Licenze e fonti\n• Meteo, vento e minima notturna da MET Norway\n• Preparazione per il Play Store"
+  "size": 46030912,
+  "notes": "• Lettore musicale durante la guida: Spotify, YT Music, altre app o la musica del telefono\n• Testi più grandi su autoradio e tablet"
 }
