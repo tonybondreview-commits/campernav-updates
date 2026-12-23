@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "1.26.0",
+  "versionCode": 30,
+  "versionName": "1.27.0",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
   "size": 46014088,
-  "notes": "• Soste, acqua, scarico e gasolio: metà mappa con i punti numerati e metà elenco\n• Icone pronte nella schermata iniziale, in tutti gli stili\n• Menu più piccolo, anche con il telefono in orizzontale\n• Pulsante 2D e 3D, e in guida il percorso intero con l'elenco delle strade\n• Il mio camper: scadenze con avviso, dati e foto dei documenti\n• Tasto per parlare di un colore diverso"
+  "notes": "• Segnala un contenuto sbagliato o offensivo e nascondi un utente\n• Termini d'uso all'iscrizione, pagina Licenze e fonti\n• Meteo, vento e minima notturna da MET Norway\n• Preparazione per il Play Store"
 }
