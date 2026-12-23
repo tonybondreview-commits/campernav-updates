@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "1.24.0",
+  "versionCode": 29,
+  "versionName": "1.26.0",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
-  "size": 45964848,
-  "notes": "• La mappa si apre in 3D su dove ti trovi\n• Percorsi da Google Maps: Condividi, poi Navicamper. Da Apple Maps: incolla il link nella ricerca\n• Nuovo stile colorato Lago e sole: Impostazioni, Mappa e aspetto, Interfaccia\n• Scegli il tuo camper da 5 modelli, le misure si compilano da sole\n• Controllo dei vicoli più affidabile\n• Le soste già trovate restano salvate sul telefono"
+  "size": 46014088,
+  "notes": "• Soste, acqua, scarico e gasolio: metà mappa con i punti numerati e metà elenco\n• Icone pronte nella schermata iniziale, in tutti gli stili\n• Menu più piccolo, anche con il telefono in orizzontale\n• Pulsante 2D e 3D, e in guida il percorso intero con l'elenco delle strade\n• Il mio camper: scadenze con avviso, dati e foto dei documenti\n• Tasto per parlare di un colore diverso"
 }
