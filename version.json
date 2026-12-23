@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "1.28.0",
+  "versionCode": 33,
+  "versionName": "1.30.0",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
-  "size": 46030912,
-  "notes": "• Lettore musicale durante la guida: Spotify, YT Music, altre app o la musica del telefono\n• Testi più grandi su autoradio e tablet"
+  "size": 46096452,
+  "notes": "• Carovana: viaggia con il gruppo del walkie-talkie, avvisi e soste proposte\n• Viaggio a tappe e costo del viaggio\n• Livella per ruota e \"c'è posto adesso\" nelle aree\n• Controllo dell'ultimo chilometro e altezze mancanti\n• Stile Material You"
 }
