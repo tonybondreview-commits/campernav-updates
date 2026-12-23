@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "1.21.0",
+  "versionCode": 25,
+  "versionName": "1.22.0",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
-  "size": 45899256,
-  "notes": "Nuova barra in basso durante la guida: arrivo, tempo e km in grande, barra di avanzamento del viaggio con code, tappe e Tutor, avvisi in arrivo (code, gasolio, Tutor, tappe) e pulsanti Dove dormo, Segnala, Fine."
+  "size": 45932040,
+  "notes": "• Percorso subito sullo schermo: i controlli continuano mentre guardi\n• Walkie-talkie rifatto: messaggi più affidabili, anche a schermo spento. Aggiornate tutti, altrimenti qualche messaggio si perde\n• Cursore sempre visibile e mappa più fluida in guida\n• Scheda del percorso più semplice: una riga ti dice se ci sono problemi\n• Il verde compare solo quando tutti i controlli sono riusciti"
 }
