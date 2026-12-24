@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "1.30.0",
+  "versionCode": 34,
+  "versionName": "1.30.1",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
   "size": 46096452,
-  "notes": "• Carovana: viaggia con il gruppo del walkie-talkie, avvisi e soste proposte\n• Viaggio a tappe e costo del viaggio\n• Livella per ruota e \"c'è posto adesso\" nelle aree\n• Controllo dell'ultimo chilometro e altezze mancanti\n• Stile Material You"
+  "notes": "• Corretta la chiusura dell'app con lo stile Material You\n• Carovana: viaggia con il gruppo del walkie-talkie, avvisi e soste proposte\n• Viaggio a tappe e costo del viaggio\n• Livella per ruota e \"c'è posto adesso\" nelle aree\n• Controllo dell'ultimo chilometro e altezze mancanti\n• Stile Material You"
 }
