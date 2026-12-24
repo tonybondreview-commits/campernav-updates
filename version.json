@@ -1,7 +1,7 @@
 {
-  "versionCode": 45,
-  "versionName": "1.38.0",
+  "versionCode": 46,
+  "versionName": "1.39.0",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
-  "size": 44470793,
-  "notes": "Più fluida: versione ottimizzata, calcoli sul percorso molto più veloci nei viaggi lunghi. Più affidabile: limiti e aree sosta restano salvati sul telefono e funzionano anche con poca rete."
+  "size": 44471045,
+  "notes": "Guida anche senza rete: se perdi il segnale continui sul percorso e ricalcola appena torna. Carovana in tempo reale: inviti e soste arrivano in pochi secondi. Se l'app si chiude da sola, il motivo viene inviato per correggerlo."
 }
