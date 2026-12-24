@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "1.37.1",
+  "versionCode": 45,
+  "versionName": "1.38.0",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
-  "size": 46270093,
-  "notes": "Configurazione guidata nuova (camper, @nome, mini tutorial dei gruppi). Il nome utente si corregge da solo e dice se è già preso. Tasto per zittire la voce in navigazione. Punti critici: vedili sulla mappa o in Street View."
+  "size": 44470793,
+  "notes": "Più fluida: versione ottimizzata, calcoli sul percorso molto più veloci nei viaggi lunghi. Più affidabile: limiti e aree sosta restano salvati sul telefono e funzionano anche con poca rete."
 }
