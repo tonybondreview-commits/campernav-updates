@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "1.34.0",
+  "versionCode": 40,
+  "versionName": "1.35.0",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
-  "size": 46190577,
-  "notes": "Nuovo stile \"Strada (prova)\" in Impostazioni → Mappa e aspetto: pannello verde da autostrada, camper in scala e cartelli stradali veri prima di partire."
+  "size": 46236077,
+  "notes": "Stile Strada più compatto in orizzontale e sull'autoradio (AVVIA sempre visibile). Prima prova di inglese e spagnolo: Impostazioni → Mappa e aspetto → Lingua."
 }
