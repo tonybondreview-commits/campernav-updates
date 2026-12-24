@@ -1,7 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "1.36.0",
+  "versionCode": 42,
+  "versionName": "1.36.1",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
   "size": 46266993,
-  "notes": "Inglese e spagnolo quasi completi (Impostazioni → Mappa e aspetto → Lingua)."
+  "notes": "Chiave Mapbox già inclusa: non serve più inserirla. Inviti della carovana più rapidi."
 }
