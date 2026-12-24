@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "1.32.0",
+  "versionCode": 37,
+  "versionName": "1.33.0",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
-  "size": 46129216,
-  "notes": "• Walkie-talkie: scegli il tuo @nomeutente, cerca persone e gruppi aperti\n• Gruppi privati o aperti, membri, inviti per nome o via WhatsApp\n• Amici: parla a due con un tocco\n• \"Con chi viaggi?\" nell'anteprima del percorso"
+  "size": 46129220,
+  "notes": "Schermata prima di partire più leggera: stato in una riga, scelta percorso e gruppo più chiare, dettagli divisi per colore (sicurezza, strada, costi, viaggio)."
 }
