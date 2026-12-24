@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "1.35.0",
+  "versionCode": 41,
+  "versionName": "1.36.0",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
-  "size": 46236077,
-  "notes": "Stile Strada più compatto in orizzontale e sull'autoradio (AVVIA sempre visibile). Prima prova di inglese e spagnolo: Impostazioni → Mappa e aspetto → Lingua."
+  "size": 46266993,
+  "notes": "Inglese e spagnolo quasi completi (Impostazioni → Mappa e aspetto → Lingua)."
 }
