@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "1.33.0",
+  "versionCode": 38,
+  "versionName": "1.33.1",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
   "size": 46129220,
-  "notes": "Schermata prima di partire più leggera: stato in una riga, scelta percorso e gruppo più chiare, dettagli divisi per colore (sicurezza, strada, costi, viaggio)."
+  "notes": "Carovana: l'invito parte quando parti davvero, arriva in pochi secondi e non compaiono più inviti vecchi."
 }
