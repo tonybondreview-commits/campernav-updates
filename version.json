@@ -1,7 +1,7 @@
 {
-  "versionCode": 53,
-  "versionName": "1.44.0",
+  "versionCode": 55,
+  "versionName": "1.45.0",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
-  "size": 44943813,
-  "notes": "Beta a codice: walkie-talkie, carovana, Il mio camper e Android Auto si sbloccano con il codice della beta. Se non ce l'hai, chiedilo dall'app (Impostazioni → Codice beta)."
+  "size": 44943625,
+  "notes": "Nuovo nome: Camperix. Tornano le icone nel menu di guida. Per eliminare l'account ora si scrive la password, così l'account viene cancellato davvero."
 }
