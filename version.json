@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "1.40.0",
+  "versionCode": 49,
+  "versionName": "1.41.0",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
-  "size": 44905589,
-  "notes": "Nuova icona con i cartelli lungo la strada e animazione all'apertura."
+  "size": 44906169,
+  "notes": "Guida rinnovata: indicazioni in verde con orario di arrivo, walkie-talkie blu, comandi a destra che si aprono con la freccia. Avviso di sicurezza prima di partire e guida anche senza rete."
 }
