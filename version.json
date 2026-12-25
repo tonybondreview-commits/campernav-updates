@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "1.42.0",
+  "versionCode": 52,
+  "versionName": "1.43.0",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
-  "size": 44922813,
-  "notes": "Nome utente: ora si salva anche dalla configurazione guidata e non cancella più la foto. Impostazioni e Il mio camper rinnovati, con riquadri grandi e misure sempre in vista. Eliminando l'account si cancellano anche gruppi, inviti e posizione."
+  "size": 44924281,
+  "notes": "Walkie-talkie tutto nuovo, un passo alla volta: scegli il tuo @nome, crea un gruppo o entra, invita gli amici e parla. Il tasto grande per parlare è sempre in basso; dal nome in alto cambi gruppo o amico."
 }
