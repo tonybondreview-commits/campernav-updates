@@ -1,7 +1,7 @@
 {
-  "versionCode": 55,
-  "versionName": "1.45.0",
+  "versionCode": 56,
+  "versionName": "1.45.1",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
-  "size": 44943625,
-  "notes": "Nuovo nome: Camperix. Tornano le icone nel menu di guida. Per eliminare l'account ora si scrive la password, così l'account viene cancellato davvero."
+  "size": 44943617,
+  "notes": "Nuovo nome: Camperix, nuova email info@camperix.net. Tornano le icone nel menu di guida. Per eliminare l'account ora si scrive la password, così l'account viene cancellato davvero."
 }
