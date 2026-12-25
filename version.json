@@ -1,7 +1,7 @@
 {
-  "versionCode": 56,
-  "versionName": "1.45.1",
-  "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
-  "size": 44943617,
-  "notes": "Nuovo nome: Camperix, nuova email info@camperix.net. Tornano le icone nel menu di guida. Per eliminare l'account ora si scrive la password, così l'account viene cancellato davvero."
+  "versionCode": 57,
+  "versionName": "1.46.0",
+  "apk": "https://camperix.net/download/camperix.apk",
+  "size": 44947661,
+  "notes": "È arrivata la nuova app Camperix. Si installa accanto a questa: aprila, rientra nel tuo account e reinserisci le misure del camper. Poi puoi disinstallare questa vecchia app."
 }

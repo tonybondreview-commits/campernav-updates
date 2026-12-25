@@ -1,50 +1,7 @@
 <!DOCTYPE html>
-<html lang="it">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Entra nel walkie-talkie · CamperNav</title>
-<style>
-  :root { color-scheme: light dark; --bg:#F4F6F5; --card:#fff; --text:#14181B; --sub:#5B6570; --accent:#17784E; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#0E1113; --card:#1A1F23; --text:#F1F4F2; --sub:#9AA5AE; --accent:#34B37B; } }
-  * { box-sizing: border-box; }
-  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; background:var(--bg); color:var(--text);
-         font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding:24px; }
-  .card { background:var(--card); border-radius:24px; padding:28px 24px; max-width:420px; width:100%; text-align:center; box-shadow:0 10px 30px rgba(0,0,0,.08); }
-  .icon { width:72px; height:72px; border-radius:20px; background:var(--accent); display:flex; align-items:center; justify-content:center; margin:0 auto 16px; }
-  h1 { font-size:22px; margin:0 0 6px; }
-  p { color:var(--sub); margin:0 0 18px; line-height:1.45; }
-  .code { font: 600 20px ui-monospace, Menlo, monospace; letter-spacing:1px; background:var(--bg); border-radius:12px; padding:10px; margin:0 0 20px; }
-  a.btn { display:block; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; font-size:17px; padding:15px; border-radius:16px; }
-  a.small { display:inline-block; margin-top:16px; color:var(--accent); font-weight:600; text-decoration:none; }
-</style>
-</head>
-<body>
-<div class="card">
-  <div class="icon">
-    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v4"/>
-    </svg>
-  </div>
-  <h1 id="title">Walkie-talkie CamperNav</h1>
-  <p id="sub">Apri CamperNav per entrare nel canale.</p>
-  <div class="code" id="code"></div>
-  <a class="btn" id="open" href="#">Apri in CamperNav</a>
-  <a class="small" href="https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk">Non hai l'app? Scaricala</a>
-</div>
-<script>
-  var q = new URLSearchParams(location.search);
-  var c = (q.get('c') || '').toUpperCase().replace(/[^A-Z0-9-]/g, '');
-  var n = q.get('n') || '';
-  var d = q.get('d') === '1';
-  document.getElementById('code').textContent = c ? 'Codice ' + c : '';
-  if (n) document.getElementById('title').textContent = d ? 'Ti chiamano alla radio' : n;
-  if (n && !d) document.getElementById('sub').textContent = 'Ti hanno invitato nel gruppo walkie-talkie.';
-  var params = 'c=' + encodeURIComponent(c) + '&n=' + encodeURIComponent(n) + (d ? '&d=1' : '');
-  var intent = 'intent://join?' + params + '#Intent;scheme=campernav;package=it.alfajed.campernav;end';
-  var a = document.getElementById('open');
-  a.href = /android/i.test(navigator.userAgent) ? intent : 'campernav://join?' + params;
-  if (c && /android/i.test(navigator.userAgent)) setTimeout(function () { location.href = intent; }, 300);
-</script>
-</body>
-</html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Walkie-talkie · Camperix</title><meta name="robots" content="noindex">
+
+<link rel="canonical" href="https://camperix.net/join/"></head>
+<body style="font-family:sans-serif;padding:24px"><p>Questa pagina si è spostata: <a id="go" href="https://camperix.net/join/">https://camperix.net/join/</a></p>
+<script>document.getElementById('go').href='https://camperix.net/join/'+location.search;location.replace('https://camperix.net/join/'+location.search+location.hash);</script></body></html>

@@ -1,5 +1,5 @@
 # Aggiorna ogni settimana l'archivio di soste e limiti che l'app tiene sul telefono (ramo "data")
-name: Dati Navicamper
+name: Dati Camperix
 on:
   workflow_dispatch:
   push:
@@ -41,7 +41,7 @@ jobs:
           fa europe/slovenia si Slovenia
       - run: |
           cd out && git init -q -b data
-          git config user.name Navicamper && git config user.email campernav@users.noreply.github.com
+          git config user.name Camperix && git config user.email camperix@users.noreply.github.com
           echo "Dati © OpenStreetMap contributors, licenza ODbL (openstreetmap.org/copyright). Estratti Geofabrik." > LEGGIMI.txt
           git add -A && git commit -qm "Dati $(date +%F)"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data

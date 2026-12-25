@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Crea l'archivio Navicamper (soste, acqua, scarichi, limiti, autovelox, Tutor) da un estratto OpenStreetMap.
+"""Crea l'archivio Camperix (soste, acqua, scarichi, limiti, autovelox, Tutor) da un estratto OpenStreetMap.
 Uso: crea_dati.py filtrato.osm.pbf paese.poly it Italia cartella_uscita
 Dati © OpenStreetMap contributors, licenza ODbL."""
 import gzip, json, os, sys, datetime
