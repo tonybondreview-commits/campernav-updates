@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "1.41.0",
+  "versionCode": 51,
+  "versionName": "1.42.0",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
-  "size": 44906169,
-  "notes": "Guida rinnovata: indicazioni in verde con orario di arrivo, walkie-talkie blu, comandi a destra che si aprono con la freccia. Avviso di sicurezza prima di partire e guida anche senza rete."
+  "size": 44922813,
+  "notes": "Nome utente: ora si salva anche dalla configurazione guidata e non cancella più la foto. Impostazioni e Il mio camper rinnovati, con riquadri grandi e misure sempre in vista. Eliminando l'account si cancellano anche gruppi, inviti e posizione."
 }
