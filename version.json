@@ -1,7 +1,7 @@
 {
-  "versionCode": 52,
-  "versionName": "1.43.0",
+  "versionCode": 53,
+  "versionName": "1.44.0",
   "apk": "https://github.com/tonybondreview-commits/campernav-updates/raw/main/CamperNav.apk",
-  "size": 44924281,
-  "notes": "Walkie-talkie tutto nuovo, un passo alla volta: scegli il tuo @nome, crea un gruppo o entra, invita gli amici e parla. Il tasto grande per parlare è sempre in basso; dal nome in alto cambi gruppo o amico."
+  "size": 44943813,
+  "notes": "Beta a codice: walkie-talkie, carovana, Il mio camper e Android Auto si sbloccano con il codice della beta. Se non ce l'hai, chiedilo dall'app (Impostazioni → Codice beta)."
 }
